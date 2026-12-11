@@ -97,6 +97,10 @@ I enjoy exploring intelligent systems, building software, and applying technolog
 
 ### 💼 Experience
 
+• 💻 Full-stack Developer — **Thinc. (Thailand Incubator)** · Oct 2026 – Present  
+&nbsp;&nbsp;&nbsp;Chulalongkorn student tech organization building software for the university community.  
+• 🏙️ Developer — **Awarehouse** · Oct 2026 – Present  
+&nbsp;&nbsp;&nbsp;Research club of Chula Engineering students solving Bangkok city problems with technology.  
 • 👨‍🏫 Teaching Assistant — POSN Computer Olympiad Camp 1  
 • 👨‍🏫 Teaching Assistant — POSN Computer Olympiad Camp 2 (Walailak University) 
 
